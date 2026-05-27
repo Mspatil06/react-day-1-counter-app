@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JavaScript Concepts Demo</title>
+</head>
+<body>
+
+<h2>1 Event Bubbling</h2>
+<div id="bubble-grand" style="padding:20px; background:#ddd;">
+ Grand Parent
+<div id="bubble-parent" style="padding:20px; background:#add8e6;">
+   Parent
+<button id="bubble-child">Click Me</button>
+</div>
+</div>
+<hr>
+<h2>2 Event Capturing</h2>
+<div id="capture-grand" style="padding:20px; background:#ddd;">
+ Grand Parent
+<div id="capture-parent" style="padding:20px; background:#90ee90;">
+   Parent
+<button id="capture-child">Click Me</button>
+</div>
+</div>
+<hr>
+<h2>3 Event Delegation</h2>
+<ul id="itemList">
+<li>Apple</li>
+<li>Banana</li>
+<li>Orange</li>
+</ul>
+
+<h2>JavaScript Concepts</h2>
+<button onclick="normalExample()">Normal</button>
+<br><br>
+<button onclick="throttledExample()">Throttle</button>
+<br><br>
+<input type="text" placeholder="Debounce typing" onkeyup="debouncedExample()">
+<br><br>
+<button onclick="runCallback()">Callback</button>
+<br><br>
+<button onclick="runResolve()">Promise Resolve</button>
+<br><br>
+<button onclick="runReject()">Promise Reject</button>
+<br><br>
+<button onclick="runThen()">.then()</button>
+<br><br>
+<button onclick="runCatch()">.catch()</button>
+<p><b> Open browser console to see output</b></p>
+<script src="./15-12-25 index.js"></script>
+</body>
+</html>

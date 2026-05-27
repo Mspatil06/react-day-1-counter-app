@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Start/Stop Counter</title>
+</head>
+
+<body>
+<div id="app">
+<h1>Interval Counter Exercise</h1>
+<div id="counter-display">0</div>
+<button id="start-button">Start Counter</button>
+<button id="stop-button">Stop Counter</button>
+
+<h2>EVENT BUBBLING (2 Examples)</h2>
+<!-- Bubbling Example 1 -->
+<div id="bubParent1" class="box">
+ Parent 1
+<button id="bubChild1">Child 1</button>
+</div>
+<!-- Bubbling Example 2 -->
+<div id="bubParent2" class="box">
+ Parent 2
+<button id="bubChild2">Child 2</button>
+</div>
+
+<hr>
+<h2>EVENT CAPTURING (2 Examples)</h2>
+<!-- Capturing Example 1 -->
+<div id="capParent1" class="box">
+ Parent A
+<button id="capChild1">Child A</button>
+</div>
+<!-- Capturing Example 2 -->
+<div id="capParent2" class="box">
+ Parent B
+<button id="capChild2">Child B</button>
+</div>
+
+<hr>
+<h2>EVENT DELEGATION (2 Examples)</h2>
+<!-- Delegation Example 1 -->
+<ul id="menu1" class="box">
+<li class="item">Home</li>
+<li class="item">About</li>
+<li class="item">Contact</li>
+</ul>
+<!-- Delegation Example 2 -->
+<ul id="menu2" class="box">
+<li class="item">Apple</li>
+<li class="item">Banana</li>
+<li class="item">Mango</li>
+</ul>
+<!-- link external JS -->
+
+</div>
+<script src="./12-12-25 index.js"></script>
+
+</body>
+</html>

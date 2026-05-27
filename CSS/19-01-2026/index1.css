@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.title {
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+/* Tablet frame */
+.tablet {
+    width: 360px;
+    border: 2px solid #999;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+/* Browser bar */
+
+.browser {
+    background: #dcdcdc;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.url {
+    flex: 1;
+    background: #fff;
+    border-radius: 6px;
+    padding: 4px 6px;
+    font-size: 11px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border: 1px solid #777;
+    border-radius: 50%;
+}
+
+/* Sections */
+
+.header {
+    background: #4fc3f7;
+    padding: 35px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.content {
+    background: #f0f0f0;
+    padding: 60px;
+    text-align: center;
+}
+
+/* Bottom grid */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.signup {
+    background: #b2dfdb;
+    padding: 35px;
+    text-align: center;
+}
+
+.feature {
+    padding: 35px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.f1 { background: #f6b26b; }
+.f2 { background: #e06666; }
+.f3 { background: #d9d9ff; }
+ 

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title> Practice Questions</title>
+<link rel="stylesheet" href="index20.css">
+</head>
+
+<body>
+<h1>Frontend Practice Set</h1>
+
+<!-- 1 -->
+<h2>Q1: Create a Sticky Navbar with Active Link Highlight</h2>
+<nav>
+<a href="#" class="active">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+b 
+<!-- 2 -->
+<h2>Q2: Create a Floating Label Input Field</h2>
+<div class="input-group">
+<input type="text" placeholder=" " required>
+<label>Name</label>
+</div>
+
+<!-- 3 -->
+<h2>Q3: Create a Card Flip Animation</h2>
+<div class="card">
+<div class="inner">
+<div class="front">Front</div>
+<div class="back">Back</div>
+</div>
+</div>
+
+<!-- 4 -->
+<h2>Q4: Create a Sidebar Toggle Menu</h2>
+<button onclick="toggleSidebar()">Menu</button>
+<div class="sidebar"></div>
+
+<!-- 5 -->
+<h2>Q5: Create a Pricing Table UI</h2>
+<div class="pricing">
+<div class="price-card">Basic</div>
+<div class="price-card">Pro</div>
+<div class="price-card">Premium</div>
+</div>
+
+<!-- 6 -->
+<h2>Q6: Create a Tooltip on Hover</h2>
+<div class="tooltip">Hover me
+<span>Tooltip text</span> 
+</div>
+
+<!-- 7 -->
+<h2>Q7: Create a Notification Badge</h2>
+<div class="badge">Inbox</div>
+
+<!-- 8 -->
+<h2>Q8: Create an Image Overlay Effect</h2>
+<div class="img-container">
+<img src="https://tse3.mm.bing.net/th/id/OIP.2mT1HUWDvrm-7hyq3QACmAHaFp?rs=1&pid=ImgDetMain&o=7&rm=3">
+<div class="overlay"></div>
+</div>
+
+<!-- 9 -->
+<h2>Q9: Create an Accordion UI</h2>
+<div class="accordion">Hover</div>
+<div class="panel">Hidden content</div>
+
+<!-- 10 -->
+<h2>Q10: Create a Login Form UI</h2>
+<form class="login">
+<input type="text" placeholder="Email">
+<input type="password" placeholder="Password">
+<button>Login</button>
+</form>
+
+<!-- 11 -->
+<h2>Q11: Create a Skeleton Loader</h2>
+<div class="loader"></div>
+
+<!-- 12 -->
+<h2>Q12: Create a Responsive Grid Layout</h2>
+<div class="grid">
+<div class="box"></div>
+<div class="box"></div>
+<div class="box"></div>
+</div>
+
+<!-- 13 -->
+<h2>Q13: Create a Toggle Switch UI</h2>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+
+<!-- 14 -->
+<h2>Q14: Create Breadcrumb Navigation</h2>
+<div class="breadcrumb">
+<a href="#">Home</a> >
+<a href="#">Products</a> >
+<a href="#">Shoes</a>
+</div>
+
+<!-- 15 -->
+<h2>Q15: Create a Modal Popup UI</h2>
+<button onclick="openModal()">Open Modal</button>
+<div class="modal" id="modal">Hello Modal</div>
+<script>
+function toggleSidebar() {
+ document.querySelector('.sidebar').classList.toggle('active');
+}
+function openModal() {
+ document.getElementById('modal').classList.add('active');
+}
+
+</script>    
+</body>
+</html> 
+
+

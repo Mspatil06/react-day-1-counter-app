@@ -1,0 +1,75 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: Arial, sans-serif;
+}
+body {
+   background: #eee;
+   padding: 20px;
+}
+.page {
+   display: flex;
+   flex-direction: column;
+   gap: 30px;
+}
+.row {
+   display: flex;
+   gap: 30px;
+   justify-content: center;
+}
+.layout {
+   width: 420px;
+   background: #fff;
+   padding: 10px;
+}
+.logo, .nav, .header, .intro, .footer,
+.sidebar, .body, .box, .cell {
+   background: #9aa0aa;
+   padding: 10px;
+   margin-bottom: 8px;
+   text-align: center;
+   font-weight: bold;
+}
+/* Common layouts */
+.top {
+   display: flex;
+   gap: 8px;
+}
+.top .logo,
+.top .nav {
+   width: 50%;
+}
+.middle {
+   display: flex;
+   gap: 8px;
+}
+.sidebar {
+   width: 30%;
+}
+.body {
+   width: 70%;
+   height: 120px;
+}
+.body.large {
+   width: 100%;
+   height: 160px;
+}
+.boxes {
+   display: flex;
+   gap: 8px;
+}
+.box {
+   width: 33.33%;
+   height: 80px;
+}
+/* Grid layout */
+.grid {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 8px;
+   margin-bottom: 8px;
+}
+.cell {
+   height: 40px;
+}

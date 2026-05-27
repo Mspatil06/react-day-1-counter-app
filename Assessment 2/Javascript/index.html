@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Password Strength Checker</h3>
+<input type="password" id="password" placeholder="Enter password">
+<br><br>
+<button onclick="checkPasswordStrength()">Check Password</button>
+<p id="result"></p>
+<script>
+       function checkPasswordStrength() {
+           let password = document.getElementById("password").value;
+           let hasNumber = false;
+           let hasUppercase = false;
+           if (password.length < 8) {
+               document.getElementById("result").innerText = "Password is too short";
+               return;
+           }
+           for (let i = 0; i < password.length; i++) {
+               let ch = password[i];
+               if (ch >= '0' && ch <= '9') {
+                   hasNumber = true;
+               }
+               if (ch >= 'A' && ch <= 'Z') {
+                   hasUppercase = true;
+               }
+           }
+           if (!hasNumber) {
+               document.getElementById("result").innerText =
+                   "Password must contain at least one number";
+               return;
+           }
+           if (!hasUppercase) {
+               document.getElementById("result").innerText =
+                   "Password must contain at least one uppercase letter";
+               return;
+           }
+           document.getElementById("result").innerText = "Password is strong";
+       }
+</script>
+
+</body>
+</html>

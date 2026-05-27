@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="./index.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>GitHub Profile Finder</h1>
+
+    <div class="search-box">
+      <input type="text" id="username" placeholder="Enter GitHub username" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="loader hidden" id="loader">
+      Loading profile...
+    </div>
+
+    <div class="profile-card hidden" id="profileCard">
+      <img id="avatar" src="" alt="avatar" />
+
+      <div class="profile-info">
+        <h2 id="name"></h2>
+        <p id="bio"></p>
+
+        <div class="stats">
+          <div>
+            <span id="followers"></span>
+            <small>Followers</small>
+          </div>
+
+          <div>
+            <span id="following"></span>
+            <small>Following</small>
+          </div>
+
+          <div>
+            <span id="repos"></span>
+            <small>Repos</small>
+          </div>
+        </div>
+
+        <a id="profileLink" target="_blank">
+          Visit Profile
+        </a>
+      </div>
+    </div>
+
+    <p class="error hidden" id="error">
+      User not found
+    </p>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>

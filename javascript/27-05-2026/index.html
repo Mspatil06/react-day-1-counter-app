@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Events Practice</title>
+<style>
+       body{
+           font-family: Arial;
+           padding: 20px;
+       }
+       #box{
+           width: 200px;
+           height: 200px;
+           background-color: red;
+           margin-top: 20px;
+       }
+       button{
+           margin: 5px;
+           padding: 10px;
+       }
+</style>
+</head>
+<body>
+
+<h1>JavaScript Events Practice</h1>
+<!-- Click Event -->
+<button id="clickBtn">Click Me</button>
+
+<h2 id="clickText"></h2>
+<!-- Double Click Event -->
+<button id="dblBtn">Double Click Me</button>
+
+<h2 id="dblText"></h2>
+<!-- Mouse Events -->
+<div id="box"></div>
+<!-- Keyboard Events -->
+<br><br>
+
+<input type="text" id="inputBox" placeholder="Type Something">
+<h2 id="keyText"></h2>
+<!-- Change Event -->
+
+<select id="course">
+<option value="">Select Course</option>
+<option value="JavaScript">JavaScript</option>
+<option value="React">React</option>
+<option value="Python">Python</option>
+</select>
+
+<h2 id="courseText"></h2>
+<!-- Form Submit -->
+
+<form id="myForm">
+<input type="text" placeholder="Enter Name">
+<button type="submit">Submit</button>
+</form>
+
+<!-- Counter -->
+<h1 id="count">0</h1>
+<button id="increase">+</button>
+<button id="decrease">-</button>
+
+<!-- Event Delegation -->
+
+<ul id="list">
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<script src="index.js"></script>
+</body>
+</html>
