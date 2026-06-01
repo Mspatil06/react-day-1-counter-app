@@ -1,0 +1,16 @@
+body {
+ font-family: Arial, sans-serif;
+ text-align: center;
+ margin-top: 50px;
+}
+.counter-box {
+ border: 1px solid black;
+ width: 300px;
+ margin: auto;
+ padding: 20px;
+ border-radius: 10px;
+}
+button {
+ padding: 10px;
+ margin: 10px;
+}

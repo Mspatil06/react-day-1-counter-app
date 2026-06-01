@@ -13,16 +13,16 @@ dblBtn.addEventListener("dblclick", function () {
 });
 
 // Mouse Over Event
-const box = document.getElementById("box");
+const box = document.getElementById("box");0-  
 box.addEventListener("mouseover", function () {
    box.style.backgroundColor = "green";
-});
+}); 
 
 // Mouse Out Event
-box.addEventListener("mouseout", function () {
-   box.style.backgroundColor = "blue";
+box.addEventListener("mouseout", function () { 
+   box.style.backgroundColor = "blue";  
 });
-
+ 
 // Keydown Event
 const inputBox = document.getElementById("inputBox");
 const keyText = document.getElementById("keyText");
@@ -66,7 +66,7 @@ form.addEventListener("submit", function (event) {
 
 // Counter Project
 let count = 0;
-const countValue = document.getElementById("count");
+const countValue = document.getElementById("count"); 
 const increaseBtn = document.getElementById("increase");
 const decreaseBtn = document.getElementById("decrease");
 
